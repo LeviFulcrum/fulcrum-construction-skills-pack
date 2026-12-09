@@ -1,0 +1,17 @@
+{
+  "name": "fulcrum-construction-skills",
+  "owner": {
+    "name": "Fulcrum Foundry"
+  },
+  "metadata": {
+    "description": "Fulcrum Foundry construction skills for US general contractors."
+  },
+  "plugins": [
+    {
+      "name": "fulcrum-construction-skills-pack",
+      "source": "./",
+      "description": "Five Fulcrum Construction OS skills for US general contractors: sub quote comparison, daily site reports, RFIs, NCRs, and contract review.",
+      "version": "1.0.0"
+    }
+  ]
+}

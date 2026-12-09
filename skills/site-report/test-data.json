@@ -1,0 +1,50 @@
+{
+  "project": "Riverside Commercial Build",
+  "project_type": "commercial",
+  "report_no": "047",
+  "date": "2026-03-16",
+  "day": "Monday",
+  "weather": "Fine, light breeze",
+  "temp_high": "22",
+  "temp_low": "14",
+  "site_supervisor": "Mark Thompson",
+  "prepared_by": "Josh Turner",
+  "visitors": [
+    {"time": "10:30", "name": "Sarah Chen", "organisation": "ABC Architecture", "purpose": "Level 1 progress walkthrough"}
+  ],
+  "deliveries": [
+    {"time": "07:30", "supplier": "ReadyMix NZ", "material": "32 MPa concrete", "quantity": "8 m\u00b3", "docket": "D-4521"}
+  ],
+  "delays": [
+    {"description": "Concrete delivery arrived late", "cause": "Supplier dispatch error", "duration": "45 min", "impact": "Lost productive pour time, pump repositioned"}
+  ],
+  "workforce": [
+    {"crew_trade": "Own forces  - Labourers", "start": "06:30", "finish": "15:00", "hours": "8", "cost_code": "SC-101", "scope_area": "Level 1 framing"},
+    {"crew_trade": "Smith Electric", "start": "07:00", "finish": "15:30", "hours": "8", "cost_code": "", "scope_area": "Level 2 rough-in"},
+    {"crew_trade": "Pacific Plumbing", "start": "07:00", "finish": "14:00", "hours": "7", "cost_code": "", "scope_area": "Ground floor fitout"}
+  ],
+  "work_completed": [
+    {"task": "Wall framing completed on gridlines A-C, north elevation", "quantity": "40", "unit": "LM", "area": "Level 1", "notes": "Progress now ~70% (was 55% Friday)"},
+    {"task": "Window headers installed W-101 through W-104", "quantity": "4", "unit": "EA", "area": "Level 1", "notes": ""},
+    {"task": "Electrical rough-in: wire pulled circuits 1-12, panel LP-2A", "quantity": "12", "unit": "circuits", "area": "Level 2 east wing", "notes": "Smith Electric"},
+    {"task": "Sanitary pipework: soil stack and branches installed", "quantity": "", "unit": "", "area": "Ground floor bathrooms", "notes": "Pacific Plumbing, 3 plumbers"}
+  ],
+  "safety": {
+    "toolbox_talk": "Yes  - Working at heights (ladder safety)",
+    "incidents": "None",
+    "observations": "Housekeeping good. Scaffold tags checked and current.",
+    "environmental": "Nil"
+  },
+  "rfis": [
+    {"ref": "RFI-024", "description": "Ceiling height clarification at corridor intersection Grid B/3", "direction": "Submitted to architect", "status": "Open"},
+    {"ref": "ASI-007", "description": "Revised door hardware schedule (D-101 to D-108)", "direction": "Received from architect", "status": "Acknowledged"}
+  ],
+  "issues_notes": "RFI-023 response still pending from architect  - 3rd day waiting. Cannot proceed with Level 2 partition layout in zone C until resolved.\n\nTomorrow: Continue Level 1 framing south elevation. Begin Level 2 ceiling grid layout (pending RFI-023).",
+  "photos": [
+    {"number": 1, "description": "Wall framing complete on gridlines A-C, north elevation. Window openings W-101 through W-104 framed and braced. Temporary bracing in place.", "location": "Level 1, north elevation"},
+    {"number": 2, "description": "Concrete pour in progress via pump truck positioned at south access road. 32 MPa ready-mix placed to slab section, rebar reinforcement visible.", "location": "Level 2, Grid A-C"},
+    {"number": 3, "description": "Electrical rough-in underway. Conduit runs and junction boxes installed along east wing corridor ceiling. Cable tray partially loaded.", "location": "Level 2, east wing"}
+  ],
+  "signed_by": "",
+  "signed_date": ""
+}
