@@ -23,7 +23,7 @@ This repo is private, so you need read access to it (see **Sharing** below) and 
 
 ### Claude desktop (Cowork) or claude.ai
 
-Download `fulcrum-construction-skills-pack.zip` from the latest release on this repo and upload it as a plugin. Or upload any single skill folder from `skills/` as a skill.
+Download `fulcrum-construction-skills-pack.plugin` from the latest release on this repo and open or upload it in the desktop app. Or upload any single skill folder from `skills/` as a skill.
 
 ## Requirements for the document outputs
 
@@ -41,7 +41,7 @@ This repository is **private**. Nothing here is public, and only people you add 
 
 - **Give someone access:** Settings → Collaborators → Add people, with the **Read** role. They can install and update the pack but can't change it.
 - **Take access away:** remove them from the same page. Their installed copy stops updating.
-- **One-off share:** send the release `.zip` directly instead of repo access.
+- **One-off share:** send the release `.plugin` file directly instead of repo access.
 
 No skill in this pack contains API keys, credentials or client data, and the scripts only read and write local files.
 
