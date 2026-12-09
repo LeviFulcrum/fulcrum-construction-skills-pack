@@ -14,8 +14,6 @@ Five skills from **Fulcrum Construction OS**, packaged on their own for US gener
 
 ### Claude Code
 
-This repo is private, so you need read access to it (see **Sharing** below) and a GitHub login on your machine (`gh auth login`).
-
 ```
 /plugin marketplace add LeviFulcrum/fulcrum-construction-skills-pack
 /plugin install fulcrum-construction-skills-pack@fulcrum-construction-skills
@@ -37,11 +35,12 @@ pip install python-docx docxtpl openpyxl
 
 ## Sharing
 
-This repository is **private**. Nothing here is public, and only people you add can see or install it.
+This repository is public: anyone with the link can browse it and install the pack. Only the owner can change it.
 
-- **Give someone access:** Settings → Collaborators → Add people, with the **Read** role. They can install and update the pack but can't change it.
-- **Take access away:** remove them from the same page. Their installed copy stops updating.
-- **One-off share:** send the release `.plugin` file directly instead of repo access.
+To share, send either link:
+
+- The repo: https://github.com/LeviFulcrum/fulcrum-construction-skills-pack
+- The latest release with the `.plugin` file: https://github.com/LeviFulcrum/fulcrum-construction-skills-pack/releases/latest
 
 No skill in this pack contains API keys, credentials or client data, and the scripts only read and write local files.
 
