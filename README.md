@@ -12,16 +12,17 @@ Five skills from **Fulcrum Construction OS**, packaged on their own for US gener
 
 ## Install
 
-### Claude Code
+**Easiest: give this repo's link to your AI assistant (Claude or ChatGPT) and say "install these skills."** It will follow [INSTALL.md](INSTALL.md), which has the steps for every app.
 
-```
-/plugin marketplace add LeviFulcrum/fulcrum-construction-skills-pack
-/plugin install fulcrum-construction-skills-pack@fulcrum-construction-skills
-```
+To do it yourself:
 
-### Claude desktop (Cowork) or claude.ai
-
-Download `fulcrum-construction-skills-pack.plugin` from the latest release on this repo and open or upload it in the desktop app. Or upload any single skill folder from `skills/` as a skill.
+| App | How |
+|---|---|
+| **Claude Code** | Run `/plugin marketplace add LeviFulcrum/fulcrum-construction-skills-pack`, then `/plugin install fulcrum-construction-skills-pack@fulcrum-construction-skills` |
+| **Claude desktop app (Cowork)** | Download [fulcrum-construction-skills-pack.plugin](https://github.com/LeviFulcrum/fulcrum-construction-skills-pack/releases/latest/download/fulcrum-construction-skills-pack.plugin) and open it in the app |
+| **Claude chat (claude.ai)** | Settings → Skills → Upload skill, once for each skill zip on the [latest release](https://github.com/LeviFulcrum/fulcrum-construction-skills-pack/releases/latest) |
+| **ChatGPT** (Business, Enterprise, Edu, Healthcare) | Plugins sidebar → Skills → Add → Upload from your computer, once for each skill zip on the [latest release](https://github.com/LeviFulcrum/fulcrum-construction-skills-pack/releases/latest) |
+| **Codex** | Copy the folders in `skills/` into `~/.agents/skills` |
 
 ## Requirements for the document outputs
 
@@ -45,6 +46,8 @@ To share, send either link:
 No skill in this pack contains API keys, credentials or client data, and the scripts only read and write local files.
 
 ## What's changed from the Construction OS originals
+
+- `rfi-drafter` and `site-report`: references to Claude-only folders were replaced with wording that works in any app (Claude, ChatGPT, Codex).
 
 - `ncr-drafter`: looked for a file named `CLUSDE.md`; it now looks for `CLAUDE.md`. The skill file also ended mid-heading, so it now finishes with the step that builds the Word NCR and documents the JSON fields the script expects.
 - `ncr-drafter` script: the document footer now reads "Fulcrum NCR Drafter".

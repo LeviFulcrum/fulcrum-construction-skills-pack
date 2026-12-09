@@ -153,7 +153,7 @@ Once the user approves the draft, generate the RFI as a .docx file using the tem
 
 **How to populate the template:**
 
-Read the docx skill (at `/mnt/skills/public/docx/SKILL.md`) for best practices on creating Word documents.
+If a Word/docx skill is available in your environment, read it first for best practices on creating Word documents.
 
 Use the template file as the base document. The template contains a single table with merged cells. Populate each field by finding and replacing the placeholder text in the table cells:
 
@@ -174,16 +174,16 @@ Leave "RESPONSE TO RFI:" blank — this is for the respondent to complete.
 
 Name the output file: `RFI-[number]_[brief-topic].docx` (e.g., `RFI-017_Light-Pole-Foundation-32-Setout.docx`)
 
-Save to `/mnt/user-data/outputs/` and present to the user.
+Save it to your environment's outputs or downloads folder and present it to the user. If you can't create files, give the user the completed RFI as text laid out in the template's fields.
 
 ### Step 7: Update the RFI Register (if provided)
 
 If the user provided an RFI register, update it with the new RFI entry:
 
 - Add a new row with: Number, RFI Name (short title), Description (brief summary), Date Raised, Status ("Open"), Approved? (blank), Date Closed (blank)
-- Save the updated register to `/mnt/user-data/outputs/` and present to the user alongside the RFI document
+- Save the updated register to the same outputs folder and present it to the user alongside the RFI document
 
-Read the xlsx skill (at `/mnt/skills/public/xlsx/SKILL.md`) for best practices on editing spreadsheets.
+If a spreadsheet/xlsx skill is available in your environment, read it first for best practices on editing spreadsheets.
 
 ## Key Principles
 

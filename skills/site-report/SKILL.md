@@ -286,9 +286,9 @@ List each documentary photo with its number, short caption, and location. Only i
 | Table borders | #D5D8DC (light gray), thin |
 | Header branding | None (generic, unbranded template) |
 
-### Scripts (Advanced - Claude Code / Co-Work only)
+### Scripts (Advanced - needs code execution)
 
-This skill package includes Python scripts for generating branded .docx files. These are optional and only work in environments with code execution (Claude Code, co-work sessions). The scripts are:
+This skill package includes Python scripts for generating branded .docx files. These are optional and only work in environments that can run Python (for example Claude Code, Cowork, Codex, or ChatGPT with code execution). The scripts are:
 - `build_template.py` - generates the editable Word template
 - `generate_site_diary.py` - fills the template with JSON data
 - `template.docx` - the pre-built template
